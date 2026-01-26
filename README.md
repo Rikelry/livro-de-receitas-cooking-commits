@@ -1,6 +1,6 @@
-# 🍴 Livro de Receitas – Cooking Commits
+# 🍴 Livro de Receitas – CooKing Commits
 
-Bem-vindo ao **Livro de Receitas Colaborativo da equipe Cooking Commits**!  
+Bem-vindo ao **Livro de Receitas Colaborativo da equipe CooKing Commits**!  
 Este repositório foi desenvolvido como parte da atividade prática de **Gerência de Configuração de Software**, aplicando Git e GitHub em um ambiente real de colaboração.
 
 ---
@@ -19,7 +19,7 @@ Criar um livro digital de receitas organizado em categorias, onde cada integrant
 
 ## 👥 Equipe
 
-**Equipe: Cooking Commits**
+**Equipe: CooKing Commits**
 
 ## Integrantes
 - Francisco de Cassio Sales Sampaio — @Cassiosampaio2016  
